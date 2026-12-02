@@ -1,1 +1,2 @@
-# AOC2025
+# AOC
+Advent of Code in Java
